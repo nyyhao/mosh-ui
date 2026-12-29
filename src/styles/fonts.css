@@ -1,0 +1,34 @@
+@font-face {
+  font-family: 'Rethink Sans';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 100 1000;
+  src: url('@fontsource-variable/rethink-sans/files/rethink-sans-latin-wght-normal.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'DM Sans';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 100 1000;
+  src: url('@fontsource-variable/dm-sans/files/dm-sans-latin-wght-normal.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Pirata One';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url('@fontsource/pirata-one/files/pirata-one-latin-400-normal.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Permanent Marker';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url('@fontsource/permanent-marker/files/permanent-marker-latin-400-normal.woff2') format('woff2');
+}
+:root {
+  --pk-font-display: 'Rethink Sans';
+  --pk-font-body: 'DM Sans';
+  --pk-font-pen: 'Permanent Marker';
+  --pk-font-logo: 'Pirata One';
+}

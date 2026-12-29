@@ -1,0 +1,15 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "rootDir": "./src/components/mosh",
+    "outDir": "dist",
+    "noEmit": false,
+    "declaration": true,
+    "removeComments": true,
+    "incremental": false,
+    "plugins": [],
+    "types": ["node", "react", "react-dom"]
+  },
+  "include": ["src/components/mosh/**/*.ts", "src/components/mosh/**/*.tsx"],
+  "exclude": ["**/__tests__/**"]
+}

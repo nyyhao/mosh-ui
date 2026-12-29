@@ -1,0 +1,10 @@
+export const BRAND_EXAMPLES = {
+  'copy-button': () => import('./copy-button'),
+  marquee: () => import('./marquee'),
+  reveal: () => import('./reveal'),
+  'wave-divider': () => import('./wave-divider'),
+  checker: () => import('./checker'),
+  burst: () => import('./burst'),
+  'number-ticker': () => import('./number-ticker'),
+  rail: () => import('./rail'),
+} satisfies Record<string, () => Promise<Record<string, unknown>>>;

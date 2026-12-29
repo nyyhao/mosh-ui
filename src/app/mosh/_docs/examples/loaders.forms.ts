@@ -1,0 +1,17 @@
+export const FORMS_EXAMPLES = {
+  'field-button': () => import('./field-button'),
+  field: () => import('./field'),
+  input: () => import('./input'),
+  textarea: () => import('./textarea'),
+  select: () => import('./select'),
+  checkbox: () => import('./checkbox'),
+  'radio-group': () => import('./radio-group'),
+  'choice-cards': () => import('./choice-cards'),
+  switch: () => import('./switch'),
+  slider: () => import('./slider'),
+  segmented: () => import('./segmented'),
+  'number-stepper': () => import('./number-stepper'),
+  chips: () => import('./chips'),
+  dropzone: () => import('./dropzone'),
+  'search-field': () => import('./search-field'),
+} satisfies Record<string, () => Promise<Record<string, unknown>>>;

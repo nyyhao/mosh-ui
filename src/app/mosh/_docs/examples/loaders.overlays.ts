@@ -1,0 +1,10 @@
+export const OVERLAYS_EXAMPLES = {
+  dialog: () => import('./dialog'),
+  'alert-dialog': () => import('./alert-dialog'),
+  sheet: () => import('./sheet'),
+  popover: () => import('./popover'),
+  tooltip: () => import('./tooltip'),
+  'dropdown-menu': () => import('./dropdown-menu'),
+  'command-menu': () => import('./command-menu'),
+  toast: () => import('./toast'),
+} satisfies Record<string, () => Promise<Record<string, unknown>>>;

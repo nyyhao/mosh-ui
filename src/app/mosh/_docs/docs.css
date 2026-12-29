@@ -1,0 +1,102 @@
+.mosh-code {
+  font-family: var(--font-geist-mono), ui-monospace, 'SF Mono', Menlo, monospace;
+  font-size: 13px;
+  line-height: 1.7;
+  tab-size: 2;
+  color: rgb(255 245 250 / 0.8);
+  font-variant-ligatures: none;
+}
+.mosh-code .tok-comment {
+  color: rgb(255 245 250 / 0.56);
+}
+.mosh-code .tok-string {
+  color: #ffd3e8;
+}
+.mosh-code .tok-keyword {
+  color: #ff5cb0;
+}
+.mosh-code .tok-component {
+  color: #ffffff;
+}
+.mosh-code .tok-tag {
+  color: #ff9ccf;
+}
+.mosh-code .tok-attr {
+  color: rgb(255 245 250 / 0.66);
+}
+.mosh-code .tok-number {
+  color: #ffd3e8;
+}
+.mosh-code .tok-fn {
+  color: #ffffff;
+}
+.mosh-code .tok-punct {
+  color: rgb(255 245 250 / 0.56);
+}
+
+.mosh-docs [id] {
+  scroll-margin-top: 88px;
+}
+
+.mosh-docs :not(pre) > code {
+  font-family: var(--font-geist-mono), ui-monospace, 'SF Mono', Menlo, monospace;
+  font-size: 0.86em;
+  padding: 0.12em 0.4em;
+  border-radius: 6px;
+  background: color-mix(in oklab, var(--mosh-fg) 9%, transparent);
+  color: var(--mosh-fg);
+  white-space: nowrap;
+}
+
+.mosh-manual :not(pre) > code {
+  white-space: normal;
+  overflow-wrap: anywhere;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+
+@keyframes docs-drawer-in {
+  from {
+    translate: -100% 0;
+  }
+}
+@keyframes docs-drawer-out {
+  to {
+    translate: -100% 0;
+  }
+}
+@keyframes docs-scrim-out {
+  to {
+    opacity: 0;
+  }
+}
+.docs-drawer[data-state='open'] {
+  animation: docs-drawer-in 320ms var(--mosh-ease-out);
+}
+.docs-drawer[data-state='closed'] {
+  animation: docs-drawer-out 180ms var(--mosh-ease-in) forwards;
+}
+.docs-scrim[data-state='closed'] {
+  animation: docs-scrim-out 180ms ease-in forwards;
+}
+@media (prefers-reduced-motion: reduce) {
+  .docs-drawer[data-state],
+  .docs-scrim[data-state] {
+    animation-duration: 1ms;
+  }
+}
+
+@keyframes docs-pop-out {
+  to {
+    opacity: 0;
+    scale: 0.96;
+  }
+}
+.docs-search[data-state='closed'] {
+  animation: docs-pop-out 140ms var(--mosh-ease-in) forwards;
+}
+@media (prefers-reduced-motion: reduce) {
+  .docs-search[data-state='closed'] {
+    animation-duration: 1ms;
+  }
+}

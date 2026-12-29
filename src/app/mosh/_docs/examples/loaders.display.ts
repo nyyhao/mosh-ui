@@ -1,0 +1,10 @@
+export const DISPLAY_EXAMPLES = {
+  card: () => import('./card'),
+  'media-tile': () => import('./media-tile'),
+  table: () => import('./table'),
+  accordion: () => import('./accordion'),
+  avatar: () => import('./avatar'),
+  stat: () => import('./stat'),
+  'empty-state': () => import('./empty-state'),
+  separator: () => import('./separator'),
+} satisfies Record<string, () => Promise<Record<string, unknown>>>;

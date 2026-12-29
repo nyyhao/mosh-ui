@@ -1,0 +1,11 @@
+export const CORE_EXAMPLES = {
+  button: () => import('./button'),
+  'icon-button': () => import('./icon-button'),
+  badge: () => import('./badge'),
+  sticker: () => import('./sticker'),
+  kbd: () => import('./kbd'),
+  spinner: () => import('./spinner'),
+  doodle: () => import('./doodle'),
+  marks: () => import('./marks'),
+  logo: () => import('./logo'),
+} satisfies Record<string, () => Promise<Record<string, unknown>>>;

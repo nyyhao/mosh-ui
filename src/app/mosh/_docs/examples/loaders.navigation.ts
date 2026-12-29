@@ -1,0 +1,12 @@
+export const NAVIGATION_EXAMPLES = {
+  tabs: () => import('./tabs'),
+  breadcrumbs: () => import('./breadcrumbs'),
+  pagination: () => import('./pagination'),
+  steps: () => import('./steps'),
+  'nav-list': () => import('./nav-list'),
+  'section-rail': () => import('./section-rail'),
+  'tab-bar': () => import('./tab-bar'),
+  alert: () => import('./alert'),
+  skeleton: () => import('./skeleton'),
+  progress: () => import('./progress'),
+} satisfies Record<string, () => Promise<Record<string, unknown>>>;
